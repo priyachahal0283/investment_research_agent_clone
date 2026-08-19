@@ -1,4 +1,4 @@
-# InvestIQ — AI Investment Research Platform
+# InvestIQ — AI Investment Research Platform (CLONE)
 
 A modern React + Vite frontend for an AI-powered investment research platform. The application provides a clean, responsive interface for starting company research and handling the research workflow.
 
